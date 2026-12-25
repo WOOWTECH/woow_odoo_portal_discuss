@@ -40,6 +40,7 @@ Odoo 18 原生就讓 portal 用戶在 `/discuss/channel/<id>` 聊天（訊息、
 - 18.0.1.0.0：從某站收編 `cs_portal_discuss` 18.0.1.0.0（自製清單模板）。
 - 18.0.1.0.1：改名為 `woow_odoo_portal_discuss`，內容不變。
 - 18.0.2.0.0：完整的 portal 討論區功能（本 README），同時取代 Code Sparks 版 `cs_portal_discuss`。
+- 18.0.2.0.2：「應用程式」裡的模組名稱、摘要與說明補上繁體中文。
 
 ## 擴充
 

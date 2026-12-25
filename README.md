@@ -77,6 +77,7 @@ Two different modules carry the technical name `cs_portal_discuss`:
 - 18.0.1.0.1: renamed to `woow_odoo_portal_discuss`, content unchanged.
 - 18.0.2.0.0: the whole portal discussions feature (this README), replacing
   the Code Sparks based `cs_portal_discuss` as well.
+- 18.0.2.0.2: Traditional Chinese module name, summary and description in Apps.
 
 ## Extending
 

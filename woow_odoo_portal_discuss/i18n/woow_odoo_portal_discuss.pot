@@ -101,3 +101,41 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:woow_odoo_portal_discuss.portal_discuss_channels
 msgid "Your Discussions"
 msgstr ""
+
+#. module: woow_odoo_portal_discuss
+#: model:ir.module.module,shortdesc:base.module_woow_odoo_portal_discuss
+msgid "Portal Discussions"
+msgstr ""
+
+#. module: woow_odoo_portal_discuss
+#: model:ir.module.module,summary:base.module_woow_odoo_portal_discuss
+msgid ""
+"Portal users list and open their Discuss conversations from /my/discussions"
+msgstr ""
+
+#. module: woow_odoo_portal_discuss
+#: model:ir.module.module,description:base.module_woow_odoo_portal_discuss
+msgid ""
+"\n"
+"Portal Discussions\n"
+"==================\n"
+"\n"
+"Odoo 18 already lets portal users chat on the Discuss page\n"
+"/discuss/channel/<id>. This module gives them the way in:\n"
+"\n"
+"* \"Discussions\" card on the portal home and the /my/discussions list:\n"
+"  their direct messages, group chats and the channels open to portal users\n"
+"  that they joined and keep pinned (same rule as the Discuss sidebar)\n"
+"* Tabs All / Direct Message / Group / Channel (?filterby=) with unread\n"
+"  counts; empty tabs hidden; other modules add tabs through\n"
+"  _portal_discussion_filters()\n"
+"* Each row: the other person's name and avatar (signed URL), the last\n"
+"  message, its date and the unread count; sorted by last activity; search\n"
+"* A back bar on the Discuss page opened from the list\n"
+"  (?discussions=1, optional ?back=/my/... validated), server-rendered\n"
+"* The conversation opens at once (no guest welcome page, no automatic\n"
+"  full-screen video); the \"Invite\" buttons are hidden for portal users\n"
+"  (Odoo refuses portal invitations on the server anyway)\n"
+"\n"
+"Replaces cs_portal_discuss (both cannot be installed together).\n"
+msgstr ""

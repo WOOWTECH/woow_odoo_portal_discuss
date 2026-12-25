@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Portal Discussions',
-    'version': '18.0.2.0.1',
+    'version': '18.0.2.0.2',
     'category': 'Productivity/Discuss',
     'summary': 'Portal users list and open their Discuss conversations from /my/discussions',
     'description': """
